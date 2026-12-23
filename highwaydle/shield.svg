@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 68">
+<defs>
+ <path id="shape" d="M32 2Q44 7 55 3C67 26 63 54 32 66C1 54-3 26 9 3Q20 7 32 2Z"/>
+ <path id="s" fill="#fff9e9" d="M0-4 1.2-1.3 4-1.3 1.8.7 2.5 3.6 0 2-2.5 3.6-1.8.7-4-1.3-1.2-1.3Z"/>
+</defs>
+<use href="#shape" fill="#102e40" stroke="#102e40" stroke-width="2.8"/>
+<path fill="#ed572c" d="M4 20 10 4Q21 8 32 3Q43 8 54 4L60 20Z"/>
+<use href="#shape" transform="translate(2 2.1) scale(.938)" fill="none" stroke="#fff9e9" stroke-width="2"/>
+<path stroke="#fff9e9" stroke-width="2" d="M5 20H59"/>
+<use href="#s" x="18" y="12.5"/><use href="#s" x="32" y="12"/><use href="#s" x="46" y="12.5"/>
+<path fill="#fff9e9" d="M12 45C13 35 43 31 31 24C53 30 25 38 25 57ZM39 57C24 39 54 32 35 24C62 30 34 38 50 48Z"/>
+</svg>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-theme="sign">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Highwaydle · Daily Interstate Game</title>
+    <meta
+      name="description"
+      content="Connect two US cities using the fewest interstates. Play a new route every day in Guided or Manual mode."
+    />
+    <link rel="icon" href="/highwaydle/shield.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="/highwaydle/assets/index-CL8Gq6d8.js"></script>
+    <link rel="stylesheet" crossorigin href="/highwaydle/assets/index-QzSsq9ea.css">
+  </head>
+  <body>
+    <header>
+      <nav class="wrap">
+        <div class="brand"><img src="/highwaydle/shield.svg" alt="" />Highwaydle</div>
+        <div class="tools">
+          <button data-action="help" aria-label="How to play"></button>
+          <button data-action="stats" aria-label="Statistics"></button>
+          <span class="divider"></span>
+          <button data-action="themes" aria-label="Themes"></button>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="challenge" aria-label="Today's challenge"></section>
+      <section class="map" aria-label="Route map">
+        <div class="viewport">
+          <img class="geography" alt="" draggable="false" src="/highwaydle/atlas.webp" />
+          <svg class="roads" viewBox="0 0 1200 720" aria-hidden="true"></svg>
+          <div class="markers"></div>
+        </div>
+        <img class="compass" src="/highwaydle/compass.svg" alt="" />
+        <div class="zoom"></div>
+        <button
+          class="fit"
+          aria-label="Reset map view"
+          title="Reset map view"
+          data-action="fit"
+        ></button>
+      </section>
+      <section class="trip" aria-label="Your route"></section>
+      <section class="play" aria-label="Highway entry"></section>
+    </main>
+    <footer class="wrap"></footer>
+    <div id="status" role="status" class="sr"></div>
+    <dialog aria-labelledby="modal-title"></dialog>
+  </body>
+</html>
